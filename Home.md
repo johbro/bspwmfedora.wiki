@@ -6,3 +6,10 @@ I break this wiki down into modular sections:
 1. Compiling & Installing bspwm
 2. Compiling & Installing a panel
 3. Compositor(Transparency), Wallpapers, & Eyecandy
+
+This how-to will get you a config roughly looking like this:
+![bspwm + fedora](http://imgur.com/a/SNaNf#1)
+Credit to /u/cchap on reddit at /r/unixporn for the awesome wallpaper
+![bspwm + fedora 22](http://imgur.com/a/SNaNf#0)
+
+Link to wallpaper: ![Wallpaper](https://i.imgur.com/l5XQ8ol.jpg)
