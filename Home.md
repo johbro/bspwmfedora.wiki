@@ -8,8 +8,10 @@ I break this wiki down into modular sections:
 3. Compositor(Transparency), Wallpapers, & Eyecandy
 
 This how-to will get you a config roughly looking like this:
-![bspwm + fedora](http://imgur.com/a/SNaNf#1)
-Credit to /u/cchap on reddit at /r/unixporn for the awesome wallpaper
-![bspwm + fedora 22](http://imgur.com/a/SNaNf#0)
+![bspwm + fedora22 clean](http://imgur.com/a/SNaNf#1)
+
+![bspwm + fedora 22 dirty](http://imgur.com/a/SNaNf#0)
 
 Link to wallpaper: ![Wallpaper](https://i.imgur.com/l5XQ8ol.jpg)
+
+Credit to /u/cchap on reddit at /r/unixporn for the awesome wallpaper
