@@ -82,12 +82,15 @@ Execute a command outside of a terminal in bspwm using dmenu (installed in our f
 dmenu will pop up at the top of the screen for you to execute a command, like firefox.
 You obviously can execute a command from a terminal as well.
 
-Now that you know some basic key commands while in bspwm, let's get into your environment.
+Now that you know some basic key commands while in bspwm, let's reboot and get into your new bspwm environment.
 
-First, save any work and book mark your location on this wiki if you're following along on the same computer as you're working on.  We'll be killing our X session and restarting GDM so that it will know bspwm exists.
+To make this as newbie friendly as possible, I suggest just restarting your computer.  Alternatively you can kill and restart GDM as well if you're going for an uptime record or something.
+When your computer comes back up, or the GDM service restarts, click your username and then click the "gear" icon and select "bspwm".
 
-Execute the following command:
-```
-systemctl restart gdm.service
-```
+You should now be in bspwm!
+Right now it's very bland but should be functional.  Reference the above commands to execute a terminal, browser, and move around.
+
+If you'd like to customize bspwm, add a panel, and a compositing manager.  Head over to the next section.
+
+
 
