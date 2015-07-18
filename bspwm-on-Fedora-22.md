@@ -5,6 +5,6 @@ I've been a huge fan of tiling window managers for a couple of years now.  I've 
 
 I'll break this wiki down into modular sections:
 
-1) bspwm compile & install
-2) panel compile & install
-3) compton compile & install
+1. bspwm compile & install
+2. panel compile & install
+3. compton compile & install
