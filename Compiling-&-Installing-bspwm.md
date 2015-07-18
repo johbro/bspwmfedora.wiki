@@ -70,7 +70,7 @@ To exit bspwm:
 ```
 Where the meta key is 99 times out of 100 your "Windows" key on your keyboard.
 
-Start a terminal in bspwm:
+Start a terminal (urxvt) in bspwm:
 ```
 <meta>-<return>
 ```
