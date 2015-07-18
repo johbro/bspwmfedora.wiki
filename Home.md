@@ -5,4 +5,4 @@ I break this wiki down into modular sections:
 
 1. Compiling & Installing bspwm
 2. Compiling & Installing a panel
-3. Compiling & Installing the compton compositor
+3. Compositor(Transparency), Wallpapers, & Eyecandy
