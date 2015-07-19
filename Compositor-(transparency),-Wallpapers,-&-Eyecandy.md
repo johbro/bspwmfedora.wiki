@@ -15,7 +15,7 @@ git clone https://github.com/chjj/compton.git
 Next install the requirements (listed in compton/README.md).  We want to install all Build & Runtime dependencies.
 Execute the following:
 ```
-sudo dnf install libX11-devel libXcomposite-devel libXdamage-devel libXfixes-devel libXext-devel libXrender-devel libXrandr-devel libXinerama-devel xorg-x11-utils mesa-libGL-devel pcre-devel dbus-devel asciidoc
+sudo dnf install libX11-devel libXcomposite-devel libXdamage-devel libXfixes-devel libXext-devel libXrender-devel libXrandr-devel libXinerama-devel libconfig-devel xorg-x11-utils mesa-libGL-devel pcre-devel dbus-devel asciidoc
 ```
 
 I know, that's a decent list of requirements there, but a compositor can do some amazing things.
